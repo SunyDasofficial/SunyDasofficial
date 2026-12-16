@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm **Suny Das** 👋 — a Computer Science & Engineering student based in Guwahati, India. I enjoy turning ideas into live web apps with **React, TypeScript, and Python**, experimenting with **Generative AI**, and shipping projects on **GitHub Pages**. Currently focused on full-stack development, cloud fundamentals, and building practical tools for students.
+Hi, I'm **Suny Das** 👋 — a Computer Engineer based in Guwahati, India. I enjoy turning ideas into live web apps with **React, TypeScript, and Python**, experimenting with **Generative AI**, and shipping projects on **GitHub Pages**. Currently focused on full-stack development, cloud fundamentals, and building practical tools for students.
 
 
 ## 🌐 Socials:
